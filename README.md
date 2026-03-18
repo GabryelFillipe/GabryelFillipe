@@ -35,8 +35,6 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GabryelFillipe&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GabryelFillipe&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens Mais Usadas" height="170" />
 </div>
 
